@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* App-specific tweaks */
+body { @apply bg-gray-50 text-gray-900; }
+.btn {
+  @apply inline-flex items-center justify-center rounded-xl px-4 py-2 font-medium transition;
+}
+.btn-primary {
+  @apply bg-black text-white hover:opacity-90 disabled:opacity-50 disabled:cursor-not-allowed;
+}
+.card {
+  @apply rounded-2xl bg-white p-6 shadow-sm border;
+}
+.input {
+  @apply w-full rounded-xl border px-3 py-2 outline-none focus:ring-2 focus:ring-black/50;
+}
+.label {
+  @apply mb-1 block text-sm font-medium text-gray-700;
+}
+.error {
+  @apply mt-1 text-sm text-red-600;
+}
